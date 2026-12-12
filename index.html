@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BelajarPas – Kuis Gaya Belajar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">📚</span>
+                <span class="logo-text">BelajarPas</span>
+            </div>
+            <button class="nav-cta btn btn-primary" id="navStartBtn">Mulai Kuis Gratis</button>
+        </div>
+    </nav>
+
+    <!-- Landing Page -->
+    <section id="landing" class="landing-page active">
+        <!-- Hero Section -->
+        <div class="hero-section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Temukan Gaya Belajar Terbaikmu</h1>
+                    <p class="hero-subtitle">Belajar jadi lebih mudah dan menyenangkan saat kamu tahu cara yang paling cocok untukmu</p>
+                    <button class="btn btn-primary btn-large" id="heroStartBtn">Mulai Kuis Gratis</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Problem Section -->
+        <div class="problem-section">
+            <div class="content-container">
+                <h2 class="section-title">Kenapa Belajar Terasa Sulit?</h2>
+                <p class="section-description">Banyak orang merasa kesulitan belajar bukan karena materinya sulit, tapi karena cara belajarnya tidak sesuai dengan gaya belajar mereka.</p>
+                <div class="problem-grid">
+                    <div class="problem-card">
+                        <div class="problem-icon">😓</div>
+                        <h3>Susah Fokus</h3>
+                        <p>Mudah teralihkan dan sulit konsentrasi saat belajar</p>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-icon">🤔</div>
+                        <h3>Cepat Lupa</h3>
+                        <p>Informasi susah masuk dan cepat hilang dari ingatan</p>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-icon">😴</div>
+                        <h3>Bosan Belajar</h3>
+                        <p>Merasa belajar membosankan dan tidak menarik</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Benefits Section -->
+        <div class="benefits-section">
+            <div class="content-container">
+                <h2 class="section-title">Manfaat Kuis Ini</h2>
+                <div class="benefits-grid">
+                    <div class="benefit-item">
+                        <div class="benefit-icon">✨</div>
+                        <h3>Kenali Diri Sendiri</h3>
+                        <p>Pahami cara kerja otakmu dan gaya belajar yang paling efektif untukmu</p>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon">🎯</div>
+                        <h3>Belajar Lebih Efektif</h3>
+                        <p>Tingkatkan hasil belajar dengan strategi yang sesuai dengan kepribadianmu</p>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon">💡</div>
+                        <h3>Tips Praktis</h3>
+                        <p>Dapatkan rekomendasi cara belajar yang bisa langsung kamu terapkan</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Learning Styles Cards -->
+        <div class="styles-section">
+            <div class="content-container">
+                <h2 class="section-title">3 Gaya Belajar Utama</h2>
+                <div class="styles-grid">
+                    <div class="style-card">
+                        <div class="style-icon">👁️</div>
+                        <h3>Visual</h3>
+                        <p>Belajar dengan melihat gambar, diagram, video, dan visualisasi lainnya</p>
+                    </div>
+                    <div class="style-card">
+                        <div class="style-icon">👂</div>
+                        <h3>Auditori</h3>
+                        <p>Belajar dengan mendengar penjelasan, diskusi, dan suara</p>
+                    </div>
+                    <div class="style-card">
+                        <div class="style-icon">✋</div>
+                        <h3>Kinestetik</h3>
+                        <p>Belajar dengan praktik langsung, gerakan, dan pengalaman nyata</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- How It Works Section -->
+        <div class="how-section">
+            <div class="content-container">
+                <h2 class="section-title">Cara Kerja Kuis</h2>
+                <div class="steps-container">
+                    <div class="step-item">
+                        <div class="step-number">1</div>
+                        <h3>Jawab 8 Pertanyaan</h3>
+                        <p>Pilih jawaban yang paling sesuai dengan kebiasaan belajarmu</p>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">2</div>
+                        <h3>Isi Data Singkat</h3>
+                        <p>Masukkan nama dan email untuk melihat hasil</p>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">3</div>
+                        <h3>Dapatkan Hasil</h3>
+                        <p>Ketahui gaya belajarmu dan tips praktis untuk belajar lebih baik</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CTA Section -->
+        <div class="cta-section">
+            <div class="content-container">
+                <h2 class="cta-title">Siap Menemukan Gaya Belajar Terbaikmu?</h2>
+                <p class="cta-description">Hanya butuh 2 menit untuk mengetahui cara belajar yang paling cocok untukmu</p>
+                <button class="btn btn-primary btn-large" id="ctaStartBtn">Mulai Kuis Gratis</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <div class="quiz-container">
+        <section id="quiz" class="section">
+            <div class="quiz-header">
+                <h2>Pertanyaan <span id="questionNumber">1</span> dari 8</h2>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressBar"></div>
+                </div>
+            </div>
+            
+            <div class="quiz-content">
+                <h3 id="questionText"></h3>
+                <div class="options" id="optionsContainer"></div>
+            </div>
+        </section>
+
+        <!-- Form Section -->
+        <section id="form" class="section">
+            <div class="form-content">
+                <h2>Hampir Selesai!</h2>
+                <p class="form-description">Masukkan nama dan email untuk melihat hasil</p>
+                
+                <form id="userForm">
+                    <div class="form-group">
+                        <label for="name">Nama</label>
+                        <input type="text" id="name" placeholder="Masukkan nama lengkap" required>
+                        <span class="error-message" id="nameError"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="contoh@email.com" required>
+                        <span class="error-message" id="emailError"></span>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">Lihat Hasil</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Result Section -->
+        <section id="result" class="section">
+            <div class="result-content">
+                <h2>Halo, <span id="userName"></span>!</h2>
+                <div class="result-card">
+                    <h3>Gaya Belajar Kamu:</h3>
+                    <div class="result-type" id="resultType"></div>
+                    <p class="result-description" id="resultDescription"></p>
+                    
+                    <div class="tips-section">
+                        <h4>Tips Belajar Untukmu:</h4>
+                        <ul id="tipsList"></ul>
+                    </div>
+                </div>
+                
+                <button class="btn btn-secondary" id="retakeBtn">Ulangi Kuis</button>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
